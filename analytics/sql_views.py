@@ -119,7 +119,6 @@ def _pick_col(columns: list[str], preferred_keywords: list[str]) -> str:
                 return col
     return columns[0]
 
-
 def _execute_view(sql: str, view_name: str, engine: Engine) -> bool:
     try:
         with engine.connect() as conn:
